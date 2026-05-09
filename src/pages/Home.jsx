@@ -5,10 +5,16 @@ import { useNavigate } from 'react-router-dom';
 const featuredItems = [
   { id: 1, name: "Floral Summer Dress", price: 89.99, category: "Dresses", image: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=500" },
   { id: 2, name: "Women's Blazer Suit", price: 149.99, category: "Suits", image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500" },
-  { id: 3, name: "Casual Denim Jacket", price: 89.99, category: "Jackets", image: "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=500" },
+  { id: 3, name: "Casual Denim ", price: 89.99, category: "Jackets", image: "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=500" },
   { id: 4, name: "Designer Handbag", price: 199.99, category: "Accessories", image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500" },
   { id: 105, name: "Navy Blue Blazer", price: 179.99, category: "Blazers", image: "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?w=500" },
   { id: 106, name: "Grey Formal Blazer", price: 99.99, category: "Blazers", image: "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=500" },
+  { id: 5, name: "Designer Suit", price: 190.01, category: "Suits", image: "pic1.png" },
+  { id: 6, name: "Designer Suit", price: 190.01, category: "Suits", image: "pic2.png" },
+  { id: 7, name: "Designer Suit", price: 190.01, category: "Suits", image: "pic3.png" },
+  { id: 8, name: "Designer Suit", price: 190.01, category: "Suits", image: "pic4.png" },
+  { id: 8, name: "Designer Suit", price: 190.01, category: "Suits", image: "pic5.png" },
+  { id: 8, name: "Designer Suit", price: 190.01, category: "Suits", image: "pic6.png" }
 ];
 
 const Home = () => {
@@ -49,21 +55,57 @@ const Home = () => {
           <div style={{ fontSize: '3rem' }}>✨</div>
           <h3>Premium Quality</h3>
           <p>Highest quality materials</p>
+          <button onClick={() => navigate('/Suits')} style={{
+            background: 'whit',
+            color: '#667eea',
+            border: 'none',
+            padding: 'rem 2rem',
+            borderRadius: '30px',
+            cursor: 'pointer',
+            fontSize: '1.1rem',
+          }}>Enter</button>
         </div>
         <div style={{ textAlign: 'center', padding: '2rem', background: '#f8f9fa', borderRadius: '15px' }}>
           <div style={{ fontSize: '3rem' }}>🚚</div>
           <h3>Free Shipping</h3>
           <p>On orders over $100</p>
+          <button onClick={() => navigate('/Women')} style={{
+            background: 'whit',
+            color: '#667eea',
+            border: 'none',
+            padding: 'rem 2rem',
+            borderRadius: '30px',
+            cursor: 'pointer',
+            fontSize: '1.1rem',
+          }}>GO</button>
         </div>
         <div style={{ textAlign: 'center', padding: '2rem', background: '#f8f9fa', borderRadius: '15px' }}>
           <div style={{ fontSize: '3rem' }}>🔄</div>
           <h3>Easy Returns</h3>
           <p>30-day return policy</p>
+          <button onClick={() => navigate('/Cart')} style={{
+            background: 'whit',
+            color: '#667eea',
+            border: 'none',
+            padding: 'rem 2rem',
+            borderRadius: '30px',
+            cursor: 'pointer',
+            fontSize: '1.1rem',
+          }}>My Item</button>
         </div>
         <div style={{ textAlign: 'center', padding: '2rem', background: '#f8f9fa', borderRadius: '15px' }}>
           <div style={{ fontSize: '3rem' }}>💳</div>
           <h3>Secure Payment</h3>
           <p>100% secure transactions</p>
+          <button onClick={() => navigate('/Cart')} style={{
+            background: 'whit',
+            color: '#667eea',
+            border: 'none',
+            padding: 'rem 2rem',
+            borderRadius: '30px',
+            cursor: 'pointer',
+            fontSize: '1.1rem',
+          }}>Payment</button>
         </div>
       </div>
 

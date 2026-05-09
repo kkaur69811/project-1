@@ -2,6 +2,10 @@ import React from 'react';
 import { useCart } from '../components/CartContext';
 
 const womenItems = [
+  { id: 100, name: "Punjabi suit", price: 190.98, category: "Suits", image: "pic1.png"},
+  { id: 100, name: "Red suit", price: 170.98, category: "Suits", image: "pic3.png"},
+  { id: 100, name: "Purple suit", price: 138.98, category: "Suits", image: "pic5.png"},
+  { id: 100, name: "Redimate Punjabi suit", price: 180.98, category: "Suits", image: "pic7.png"},
   { id: 101, name: "Floral Summer Dress", price: 89.99, category: "Dresses", image: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=500" },
   { id: 102, name: "Red Evening Gown", price: 299.99, category: "Dresses", image: "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=500" },
   { id: 103, name: "White Lace Dress", price: 159.99, category: "Dresses", image: "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=500" },
@@ -12,7 +16,7 @@ const womenItems = [
   { id: 108, name: "Black Leather Jacket", price: 199.99, category: "Jackets", image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500" },
   { id: 109, name: "White Silk Blouse", price: 79.99, category: "Tops", image: "https://images.unsplash.com/photo-1598550874175-4d0ef436c909?w=500" },
   { id: 110, name: "Blue Skinny Jeans", price: 119.99, category: "Bottoms", image: "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500" },
-  { id: 111, name: "Brown Leather Boots", price: 159.99, category: "Footwear", image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500" },
+  { id: 111, name: "Blue High Heels", price: 159.99, category: "Footwear", image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500" },
   { id: 113, name: "Designer Handbag", price: 199.99, category: "Accessories", image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500" }
 ];
 

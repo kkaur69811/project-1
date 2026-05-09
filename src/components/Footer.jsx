@@ -16,7 +16,7 @@ const Footer = () => {
         gap: '2rem'
       }}>
         <div>
-          <h3>Élégance</h3>
+          <h3>Colletions</h3>
           <p>Premium women's fashion for the modern woman</p>
         </div>
         <div>
@@ -40,7 +40,7 @@ const Footer = () => {
         </div>
       </div>
       <div style={{ textAlign: 'center', padding: '1rem', borderTop: '1px solid #34495e' }}>
-        <p>&copy; 2024 Élégance Women's Collection. All rights reserved.</p>
+        <p>&copy; 2026 Women's Collection. All rights reserved.</p>
       </div>
     </footer>
   );

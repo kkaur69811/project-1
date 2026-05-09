@@ -2,18 +2,18 @@ import React from 'react';
 import { useCart } from '../components/CartContext';
 
 const suitsItems = [
-  { id: 201, name: "Classic Black Blazer Suit", price: 399.99, category: "Formal Suit", image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500" },
-  { id: 202, name: "Navy Blue Power Suit", price: 429.99, category: "Formal Suit", image: "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?w=500" },
-  { id: 203, name: "Grey Professional Suit", price: 449.99, category: "Formal Suit", image: "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=500" },
-  { id: 101, name: "Floral Summer Dress", price: 89.99, category: "Dresses", image: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=500" },
-  { id: 102, name: "Red Evening Gown", price: 299.99, category: "Dresses", image: "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=500" },
-  { id: 103, name: "White Lace Dress", price: 159.99, category: "Dresses", image: "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=500" },
-  { id: 206, name: "Designer Women Blazer", price: 229.99, category: "Blazer", image: "https://images.unsplash.com/photo-1598550874175-4d0ef436c909?w=500" },
-  { id: 207, name: "Wedding Guest Suit", price: 499.99, category: "Wedding Suit", image: "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=500" },
-  { id: 208, name: "Pink Formal Blazer", price: 279.99, category: "Formal Suit", image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500" },
-  { id: 209, name: "Double Breasted Suit", price: 459.99, category: "Formal Suit", image: "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?w=500" },
-    { id: 111, name: "Brown Leather Boots", price: 159.99, category: "Footwear", image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500" },
-  { id: 113, name: "Designer Handbag", price: 199.99, category: "Accessories", image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500" }
+  {id: 1, name: "Pink colours Frwak suit", price: 190.98, category: "Suits", image: "pic8.png" },
+  {id: 2, name: "Blue colours Frwak suit", price: 189.98, category: "Suits", image: "pic9.png" },
+  {id: 3, name: "Pink  suit", price: 178.98, category: "Suits", image: "pic10.png" },
+  {id: 4, name: "Plazo  suit", price: 150.98, category: "Suits", image: "pic11.png" },
+  {id: 5, name: "Pink Plazo suit", price: 190.98, category: "Suits", image: "pic12.png" },
+  {id: 6, name: "Parrot colour  suit", price: 90.98, category: "Suits", image: "pic7.png" },
+  {id: 7, name: "Punjabi suit", price: 190.98, category: "Suits", image: "pic5.png" },
+  {id: 8, name: "Designer suit", price: 143.98, category: "Suits", image: "pic6.png" },
+  {id: 9, name: "Peach Colour suit", price: 69.98, category: "Suits", image: "pic4.png" },
+  {id: 10, name: "Pink brended suit", price: 290.98, category: "Suits", image: "pic2.png" },
+  {id: 11, name: "Brended suit", price: 199.98, category: "Suits", image: "pic1.png" },
+  {id: 12, name: "Latests Punjabi Suit", price: 200.98, category: "Suits", image: "pic3.png" },
 ];
 
 const Suits = () => {
