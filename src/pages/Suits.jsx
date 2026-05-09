@@ -2,18 +2,18 @@ import React from 'react';
 import { useCart } from '../components/CartContext';
 
 const suitsItems = [
-  {id: 1, name: "Pink colours Frwak suit", price: 190.98, category: "Suits", image: "pic8.png" },
-  {id: 2, name: "Blue colours Frwak suit", price: 189.98, category: "Suits", image: "pic9.png" },
-  {id: 3, name: "Pink  suit", price: 178.98, category: "Suits", image: "pic10.png" },
-  {id: 4, name: "Plazo  suit", price: 150.98, category: "Suits", image: "pic11.png" },
-  {id: 5, name: "Pink Plazo suit", price: 190.98, category: "Suits", image: "pic12.png" },
-  {id: 6, name: "Parrot colour  suit", price: 90.98, category: "Suits", image: "pic7.png" },
-  {id: 7, name: "Punjabi suit", price: 190.98, category: "Suits", image: "pic5.png" },
-  {id: 8, name: "Designer suit", price: 143.98, category: "Suits", image: "pic6.png" },
-  {id: 9, name: "Peach Colour suit", price: 69.98, category: "Suits", image: "pic4.png" },
-  {id: 10, name: "Pink brended suit", price: 290.98, category: "Suits", image: "pic2.png" },
-  {id: 11, name: "Brended suit", price: 199.98, category: "Suits", image: "pic1.png" },
-  {id: 12, name: "Latests Punjabi Suit", price: 200.98, category: "Suits", image: "pic3.png" },
+  { id: 1, name: "Pink colours Frwak suit", price: 190.98, category: "Suits", image: "pic8.png" },
+  { id: 2, name: "Blue colours Frwak suit", price: 189.98, category: "Suits", image: "pic9.png" },
+  { id: 3, name: "Pink  suit", price: 178.98, category: "Suits", image: "pic10.png" },
+  { id: 4, name: "Plazo  suit", price: 150.98, category: "Suits", image: "pic11.png" },
+  { id: 5, name: "Pink Plazo suit", price: 190.98, category: "Suits", image: "pic12.png" },
+  { id: 6, name: "Parrot colour  suit", price: 90.98, category: "Suits", image: "pic7.png" },
+  { id: 7, name: "Punjabi suit", price: 190.98, category: "Suits", image: "pic5.png" },
+  { id: 8, name: "Designer suit", price: 143.98, category: "Suits", image: "pic6.png" },
+  { id: 9, name: "Peach Colour suit", price: 69.98, category: "Suits", image: "pic4.png" },
+  { id: 10, name: "Pink brended suit", price: 290.98, category: "Suits", image: "pic2.png" },
+  { id: 11, name: "Brended suit", price: 199.98, category: "Suits", image: "pic1.png" },
+  { id: 12, name: "Latests Punjabi Suit", price: 200.98, category: "Suits", image: "pic3.png" },
 ];
 
 const Suits = () => {
